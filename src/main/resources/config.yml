@@ -1,0 +1,13 @@
+storage:
+  #SQLITE, MYSQL
+  type: "SQLITE"
+  #If you have selected MYSQL configure the connection data here
+  host: "127.0.0.1:3306"
+  database: "your_database"
+  username: "your_username"
+  password: "your_password"
+
+redis:
+  #configure the connection data here
+  host: "192.168.0.100:6379"
+  password: "your_password"
